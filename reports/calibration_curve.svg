@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500" font-family="DejaVu Sans, Verdana, sans-serif">
+<rect width="600" height="500" fill="#FFFFFF"/>
+<line x1="179.0" y1="50" x2="179.0" y2="440" stroke="#E5E9EE"/>
+<line x1="278.0" y1="50" x2="278.0" y2="440" stroke="#E5E9EE"/>
+<line x1="377.0" y1="50" x2="377.0" y2="440" stroke="#E5E9EE"/>
+<line x1="476.0" y1="50" x2="476.0" y2="440" stroke="#E5E9EE"/>
+<line x1="80" y1="362.0" x2="575" y2="362.0" stroke="#E5E9EE"/>
+<line x1="80" y1="284.0" x2="575" y2="284.0" stroke="#E5E9EE"/>
+<line x1="80" y1="206.0" x2="575" y2="206.0" stroke="#E5E9EE"/>
+<line x1="80" y1="128.0" x2="575" y2="128.0" stroke="#E5E9EE"/>
+<rect x="80" y="50" width="495" height="390" fill="none" stroke="#4A4A4A"/>
+<line x1="80.0" y1="440" x2="80.0" y2="445" stroke="#4A4A4A"/>
+<text x="80.0" y="460" font-size="11" text-anchor="middle" fill="#333333">0.0</text>
+<line x1="179.0" y1="440" x2="179.0" y2="445" stroke="#4A4A4A"/>
+<text x="179.0" y="460" font-size="11" text-anchor="middle" fill="#333333">0.2</text>
+<line x1="278.0" y1="440" x2="278.0" y2="445" stroke="#4A4A4A"/>
+<text x="278.0" y="460" font-size="11" text-anchor="middle" fill="#333333">0.4</text>
+<line x1="377.0" y1="440" x2="377.0" y2="445" stroke="#4A4A4A"/>
+<text x="377.0" y="460" font-size="11" text-anchor="middle" fill="#333333">0.6</text>
+<line x1="476.0" y1="440" x2="476.0" y2="445" stroke="#4A4A4A"/>
+<text x="476.0" y="460" font-size="11" text-anchor="middle" fill="#333333">0.8</text>
+<line x1="575.0" y1="440" x2="575.0" y2="445" stroke="#4A4A4A"/>
+<text x="575.0" y="460" font-size="11" text-anchor="middle" fill="#333333">1.0</text>
+<line x1="75" y1="440.0" x2="80" y2="440.0" stroke="#4A4A4A"/>
+<text x="71" y="444.0" font-size="11" text-anchor="end" fill="#333333">0.0</text>
+<line x1="75" y1="362.0" x2="80" y2="362.0" stroke="#4A4A4A"/>
+<text x="71" y="366.0" font-size="11" text-anchor="end" fill="#333333">0.2</text>
+<line x1="75" y1="284.0" x2="80" y2="284.0" stroke="#4A4A4A"/>
+<text x="71" y="288.0" font-size="11" text-anchor="end" fill="#333333">0.4</text>
+<line x1="75" y1="206.0" x2="80" y2="206.0" stroke="#4A4A4A"/>
+<text x="71" y="210.0" font-size="11" text-anchor="end" fill="#333333">0.6</text>
+<line x1="75" y1="128.0" x2="80" y2="128.0" stroke="#4A4A4A"/>
+<text x="71" y="132.0" font-size="11" text-anchor="end" fill="#333333">0.8</text>
+<line x1="75" y1="50.0" x2="80" y2="50.0" stroke="#4A4A4A"/>
+<text x="71" y="54.0" font-size="11" text-anchor="end" fill="#333333">1.0</text>
+<line x1="80" y1="440" x2="575" y2="50" stroke="#999999" stroke-width="1.2" stroke-dasharray="5,4"/>
+<polyline points="80.4,440.0 81.5,440.0 83.8,440.0 87.8,440.0 96.5,425.6 122.0,422.4 171.9,403.2 268.4,358.5 441.5,285.0 552.5,134.7" fill="none" stroke="#3C7DBF" stroke-width="2"/>
+<circle cx="80.4" cy="440.0" r="4" fill="#3C7DBF"/>
+<circle cx="81.5" cy="440.0" r="4" fill="#3C7DBF"/>
+<circle cx="83.8" cy="440.0" r="4" fill="#3C7DBF"/>
+<circle cx="87.8" cy="440.0" r="4" fill="#3C7DBF"/>
+<circle cx="96.5" cy="425.6" r="4" fill="#3C7DBF"/>
+<circle cx="122.0" cy="422.4" r="4" fill="#3C7DBF"/>
+<circle cx="171.9" cy="403.2" r="4" fill="#3C7DBF"/>
+<circle cx="268.4" cy="358.5" r="4" fill="#3C7DBF"/>
+<circle cx="441.5" cy="285.0" r="4" fill="#3C7DBF"/>
+<circle cx="552.5" cy="134.7" r="4" fill="#3C7DBF"/>
+<text x="327" y="486" font-size="12" text-anchor="middle" fill="#333333">Средняя предсказанная вероятность</text>
+<text x="20" y="245" font-size="12" text-anchor="middle" fill="#333333" transform="rotate(-90 20 245)">Реальная доля покупок</text>
+<text x="327" y="30" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Калибровочная кривая</text>
+<rect x="94" y="64" width="170" height="49" fill="#FFFFFF" stroke="#CCCCCC"/>
+<line x1="105" y1="77" x2="130" y2="77" stroke="#3C7DBF" stroke-width="2"/>
+<circle cx="117.5" cy="77" r="3.5" fill="#3C7DBF"/>
+<text x="136" y="81" font-size="11" fill="#333333">CatBoost</text>
+<line x1="105" y1="94" x2="130" y2="94" stroke="#999999" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="136" y="98" font-size="11" fill="#333333">Идеальная калибровка</text>
+</svg>
