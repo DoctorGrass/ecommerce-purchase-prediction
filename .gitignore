@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+models/
+catboost_info/
+data/*.csv
+.DS_Store
